@@ -7,7 +7,7 @@ I'm an MSc Computing student at **Imperial College London**, currently working o
 - **MSc Thesis — Context-Aware Social Assistive Robot** *(Private)*
   *Building a system on the Reachy Mini robot integrating real-time engagement detection, emotion recognition (DeepFace), and LLM-based conversational support for university students with ADHD. Supervised by Prof. Nicole Salomons at the PAIR Lab.*
 
-- **Job Finder** — [Code](https://github.com/timotizianomeier/jobfinder)
+- **Job Finder** *(Private)*
   *An automated job search tool that aggregates and filters listings based on custom criteria, cutting down the manual effort of tracking opportunities across platforms.*
 
 - **Pomodoro App** — [Code](https://github.com/timotizianomeier/studytracker)
