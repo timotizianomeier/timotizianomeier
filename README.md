@@ -5,7 +5,7 @@ I'm an MSc Computing student at **Imperial College London**, finishing my thesis
 ## 🎓 University & Professional
 
 - **MSc Thesis — Task-Aware Social Robot for Students with ADHD** — [Code](https://github.com/timotizianomeier/MSc-Project-Codebase)
-  *A study companion running on the Reachy Mini robot, combining real-time engagement detection (LCAS engagement detector), facial emotion recognition (EmotiEffLib), and an voice assistant built on Huggin Face's speech-to-speech architecture that steps in when a student drifts off task. Supervised by Prof. Nicole Salomons at the PAIR Lab.*
+  *A study companion running on the Reachy Mini robot, combining real-time engagement detection (LCAS engagement detector), facial emotion recognition (EmotiEffLib), and a voice assistant built on Huggin Face's speech-to-speech architecture that steps in when a student drifts off task. Supervised by Prof. Nicole Salomons at the PAIR Lab.*
 
 - **MSc Computing Cheatsheets** — [Code](https://github.com/timotizianomeier/MSc-Computing-Cheatsheets)
   *LaTeX cheatsheets for Imperial's MSc Computing programme, shared publicly in the hope future students find them useful.*
