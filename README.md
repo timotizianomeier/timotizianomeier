@@ -1,36 +1,34 @@
 # Hi there, I'm Timo! 👋
 
-I'm an MSc Computing student at **Imperial College London**, finishing my thesis at the Personal, Assistive, and Intelligent Robotics (PAIR) Lab under the supervision of Prof. Nicole Salomons. I'm broadly interested in ML applied to high-stakes domains, human-robot interaction, and building things that actually work in the real world.
+MSc Computing student at **Imperial College London**, finishing my thesis at the PAIR Lab (Prof. Nicole Salomons). Interested in ML for high-stakes domains, human-robot interaction, and building things that work in the real world.
+
+**Tools:** Python · NumPy · SciPy · pandas · scikit-learn · PyTorch · statsmodels · matplotlib · LLM APIs · pytest · Git
+
+🔒 *Private = Imperial coursework or confidential case study. Happy to share code snippets on request.*
 
 ## 🎓 University & Professional
 
-- **MSc Thesis — Task-Aware Social Robot for Students with ADHD** — [Code](https://github.com/timotizianomeier/MSc-Project-Codebase)
-  *A study companion running on the Reachy Mini robot, combining real-time engagement detection (LCAS engagement detector), facial emotion recognition (EmotiEffLib), and a voice assistant built on Huggin Face's speech-to-speech architecture that steps in when a student drifts off task. Supervised by Prof. Nicole Salomons at the PAIR Lab.*
+- **MSc Thesis: Social Robot for Students with ADHD** · [Code](https://github.com/timotizianomeier/MSc-Project-Codebase)
+  Reachy Mini study companion: engagement detection + emotion recognition + voice assistant that steps in when a student drifts off task.
+- **AI Theme Exposure** 🔒 · *case study, multi-strategy hedge fund*
+  LLM-classified text index (~33k headlines, calls, filings) vs. factor-model AI beta for 9 US stocks. `pandas` `statsmodels` `scikit-learn`
+- **Legal Document Extraction** 🔒 · *case study, legal-AI company*
+  3-step LLM prompt pipeline for M&A agreements, with an eval harness over 48 test cases.
+- **Brain Tumour Segmentation** 🔒 · *Computer Vision coursework*
+  U-Net from scratch on brain MRI, 4-class segmentation. `PyTorch`
+- **Image Filtering** 🔒 · *Computer Vision coursework*
+  Gaussian, separable and Sobel filters, PSNR evaluation, runtime benchmarks. `NumPy` `SciPy` `PyTorch`
+- **Neural Networks & Decision Trees** 🔒 · *Machine Learning coursework*
+  NN library from scratch with backprop, house-price regressor, decision tree with 10-fold CV. `NumPy` `pandas` `PyTorch`
+- **MSc Computing Cheatsheets** · [Code](https://github.com/timotizianomeier/MSc-Computing-Cheatsheets) · LaTeX cheatsheets for Imperial's MSc Computing.
+- **NeetCode Submissions** · [Code](https://github.com/timotizianomeier/neetcode-submissions) · Data structures and algorithms practice.
 
-- **MSc Computing Cheatsheets** — [Code](https://github.com/timotizianomeier/MSc-Computing-Cheatsheets)
-  *LaTeX cheatsheets for Imperial's MSc Computing programme, shared publicly in the hope future students find them useful.*
+## 🛠️ Personal
 
-- **Courseworks** — [gitlab.doc.ic.ac.uk/ttm25](https://gitlab.doc.ic.ac.uk/ttm25)
-  *Imperial uses **GitLab** for all coursework submissions, with some of them being private.*
+- **Study Tracker** · [Code](https://github.com/timotizianomeier/StudyTracker) · macOS menu bar Pomodoro app with focus logging, app blocker and analytics.
+- **World Cup Live Tracker** · [Code](https://github.com/timotizianomeier/world-cup-live-tracker) · macOS menu bar app for live World Cup 2026 scores.
+- **Strava Map** · [Code](https://github.com/timotizianomeier/StravaMap) · All your Strava activities as GPS traces on an interactive map.
+- **Housing Finder** 🔒 · Parses listing alert emails, scores them with an LLM, sends a daily ranked digest.
+- **Job Finder** 🔒 · Same idea for jobs, plus a tracker that learns from my ratings.
 
-- **NeetCode Submissions** — [Code](https://github.com/timotizianomeier/neetcode-submissions)
-  *My worked solutions to NeetCode's data structures and algorithms problems, one commit per attempt.*
-
-## 🛠️ Personal & Productivity
-
-- **Study Tracker** — [Code](https://github.com/timotizianomeier/StudyTracker)
-  *A macOS menu bar app for timed Pomodoro sessions: native notifications, post-session focus logging, an app blocker that quits distractions while you work, distraction analytics, and guided breathing exercises. Everything stays in local SQLite - no accounts, no network.*
-
-- **World Cup Live Tracker** — [Code](https://github.com/timotizianomeier/world-cup-live-tracker)
-  *A macOS menu bar app showing live FIFA World Cup 2026 scores. No terminal needed after the one-time build.*
-
-- **Strava Map** — [Code](https://github.com/timotizianomeier/StravaMap)
-  *Visualise all your Strava activities as GPS traces on an interactive London map — spot the gaps, discover new areas, plan your next run.*
-
-- **Housing Finder** *(Private)*
-  *An automated tool that pulls property listings out of portal alert emails, filters them against hard criteria, scores the survivors with an LLM, and sends a ranked digest every morning. Feel free to reach out if you'd like to hear more about the exact build.*
-
-- **Job Finder** *(Private)*
-  *The same idea applied to the job hunt: aggregates postings from alerts, job boards, and company career pages, scores them against my own criteria with an LLM, and delivers a daily digest plus a tracker that learns from my ratings.*
-
-Feel free to reach out if you'd like to collaborate or chat about ML, robotics, or anything in between!
+Happy to chat about ML, robotics, or anything in between!
